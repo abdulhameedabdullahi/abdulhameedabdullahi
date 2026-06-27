@@ -22,7 +22,7 @@ Right now I'm deepening my work in **AI-integrated systems** — building produc
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Go to Content**](https://github.com/abdulhameedabdullahi) | AI-powered tool that connects to GitHub and converts code into publishable developer content | Node.js · TypeScript · Gemini API · GitHub OAuth |
+| [**CodeToContent**](https://github.com/abdulhameedabdullahi) | AI-powered tool that connects to GitHub and converts code into publishable developer content | Node.js · TypeScript · Gemini API · GitHub OAuth |
 | [**GlucoCare**](https://github.com/abdulhameedabdullahi) | End-to-end health platform for diabetic patients — glucose tracking, AI consultations, pharmacy & emergency access | Node.js · TypeScript · PostgreSQL · AWS |
 | [**Inventory Pro**](https://github.com/abdulhameedabdullahi) | Complete inventory and sales system for a retail client — replaced manual spreadsheet workflow with real-time tracking and analytics | Node.js · TypeScript · PostgreSQL · AWS S3 |
 
